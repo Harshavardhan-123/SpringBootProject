@@ -1,2 +1,2 @@
 # SpringBootProject
-Project: How to get dynamic data
+Project: How to get dynamic data.
